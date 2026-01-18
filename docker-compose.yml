@@ -1,0 +1,12 @@
+services:
+  pysystemtrade:
+    build:
+      context: .
+      args:
+        # pulled from .env file
+        REPO_URL: ${REPO_URL}
+        REPO_REF: ${REPO_REF}
+    image: felixjongleur42/pysystemtrade
+    container_name: pysystemtrade
+    command: python3
+    tty: true

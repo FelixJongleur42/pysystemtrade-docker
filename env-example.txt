@@ -1,0 +1,3 @@
+# Default environment variables for docker-compose and Dockerfile build args
+REPO_URL="https://github.com/robcarver17/pysystemtrade.git"
+REPO_REF="1.8.2"
