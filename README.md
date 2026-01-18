@@ -1,5 +1,5 @@
 # Introduction
-This is a dockerization effort for [psystemtrade](https://github.com/robcarver17/pysystemtrade).
+This is a dockerization effort for [pysystemtrade](https://github.com/robcarver17/pysystemtrade).
 
 # How to Build
 1. copy `env-example.txt` to `.env`
